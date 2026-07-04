@@ -1,0 +1,181 @@
+// Sample hotel & destination data for Danube Stays
+
+export const destinations = [
+    { id: 'dubai', name: 'Dubai', country: 'UAE', image: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80', properties: 1240, tag: 'Trending' },
+    { id: 'paris', name: 'Paris', country: 'France', image: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80', properties: 980, tag: 'Romantic' },
+    { id: 'tokyo', name: 'Tokyo', country: 'Japan', image: 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80', properties: 760, tag: 'Cultural' },
+    { id: 'bali', name: 'Bali', country: 'Indonesia', image: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80', properties: 540, tag: 'Tropical' },
+    { id: 'newyork', name: 'New York', country: 'USA', image: 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80', properties: 1120, tag: 'City' },
+    { id: 'istanbul', name: 'Istanbul', country: 'Turkey', image: 'https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800&q=80', properties: 690, tag: 'Historic' },
+];
+
+export const hotels = [
+    {
+        id: 1,
+        name: 'Burj Aurora Resort & Spa',
+        location: 'Dubai, UAE',
+        destination: 'dubai',
+        rating: 4.9,
+        reviews: 2841,
+        price: 420,
+        currency: '$',
+        image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80',
+        gallery: [
+            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80',
+            'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80',
+            'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80',
+        ],
+        type: 'Resort',
+        amenities: ['wifi', 'pool', 'spa', 'gym', 'parking', 'restaurant', 'bar', 'beach'],
+        description: 'A breathtaking luxury resort overlooking the iconic skyline, featuring an infinity pool, award-winning spa, and world-class dining experiences.',
+        badge: 'Editor\'s Choice',
+        rooms: [
+            { id: 'r1', name: 'Deluxe King Room', size: '45 m²', beds: '1 King Bed', guests: 2, price: 420, image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80' },
+            { id: 'r2', name: 'Executive Suite', size: '80 m²', beds: '1 King + Living Area', guests: 3, price: 680, image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80' },
+            { id: 'r3', name: 'Panorama Penthouse', size: '160 m²', beds: '2 Bedrooms', guests: 4, price: 1240, image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80' },
+        ],
+    },
+    {
+        id: 2,
+        name: 'Seine Grand Palace',
+        location: 'Paris, France',
+        destination: 'paris',
+        rating: 4.8,
+        reviews: 1923,
+        price: 380,
+        currency: '$',
+        image: 'https://images.unsplash.com/photo-1455587734955-081b22074882?w=800&q=80',
+        gallery: [
+            'https://images.unsplash.com/photo-1455587734955-081b22074882?w=800&q=80',
+            'https://images.unsplash.com/photo-1445019988603-6492e870d6e3?w=800&q=80',
+            'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80',
+        ],
+        type: 'Hotel',
+        amenities: ['wifi', 'spa', 'gym', 'restaurant', 'bar', 'concierge'],
+        description: 'An elegant 19th-century palace hotel steps from the Seine, blending timeless Parisian charm with modern luxury.',
+        badge: 'Luxury',
+        rooms: [
+            { id: 'r1', name: 'Classic Double', size: '30 m²', beds: '1 Double Bed', guests: 2, price: 380, image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80' },
+            { id: 'r2', name: 'Eiffel View Suite', size: '55 m²', beds: '1 King Bed', guests: 2, price: 620, image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80' },
+        ],
+    },
+    {
+        id: 3,
+        name: 'Sakura Tower Tokyo',
+        location: 'Tokyo, Japan',
+        destination: 'tokyo',
+        rating: 4.7,
+        reviews: 1567,
+        price: 290,
+        currency: '$',
+        image: 'https://images.unsplash.com/photo-1522312792810-8c10c8a6d2a3?w=800&q=80',
+        gallery: [
+            'https://images.unsplash.com/photo-1522312792810-8c10c8a6d2a3?w=800&q=80',
+            'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80',
+        ],
+        type: 'Hotel',
+        amenities: ['wifi', 'gym', 'restaurant', 'bar', 'parking'],
+        description: 'A sleek high-rise in the heart of Shibuya with panoramic city views, minimalist design, and impeccable Japanese hospitality.',
+        badge: 'New',
+        rooms: [
+            { id: 'r1', name: 'Modern Twin', size: '28 m²', beds: '2 Single Beds', guests: 2, price: 290, image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80' },
+            { id: 'r2', name: 'Skyline Suite', size: '60 m²', beds: '1 King Bed', guests: 3, price: 540, image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80' },
+        ],
+    },
+    {
+        id: 4,
+        name: 'Ubud Jungle Retreat',
+        location: 'Bali, Indonesia',
+        destination: 'bali',
+        rating: 4.9,
+        reviews: 2104,
+        price: 240,
+        currency: '$',
+        image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80',
+        gallery: [
+            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80',
+            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&q=80',
+            'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80',
+        ],
+        type: 'Villa',
+        amenities: ['wifi', 'pool', 'spa', 'restaurant', 'beach', 'bar'],
+        description: 'Private villas nestled in the lush Ubud jungle with private infinity pools, open-air bathrooms, and serene rice terrace views.',
+        badge: 'Best Value',
+        rooms: [
+            { id: 'r1', name: 'Jungle Villa', size: '90 m²', beds: '1 King Bed', guests: 2, price: 240, image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80' },
+            { id: 'r2', name: 'Pool Villa', size: '140 m²', beds: '1 King + Terrace', guests: 4, price: 410, image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80' },
+        ],
+    },
+    {
+        id: 5,
+        name: 'Manhattan Sky Hotel',
+        location: 'New York, USA',
+        destination: 'newyork',
+        rating: 4.6,
+        reviews: 3210,
+        price: 350,
+        currency: '$',
+        image: 'https://images.unsplash.com/photo-1569377013047-7c2d4d6df0e4?w=800&q=80',
+        gallery: [
+            'https://images.unsplash.com/photo-1569377013047-7c2d4d6df0e4?w=800&q=80',
+            'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80',
+        ],
+        type: 'Hotel',
+        amenities: ['wifi', 'gym', 'restaurant', 'bar', 'parking', 'concierge'],
+        description: 'A stylish Midtown hotel with floor-to-ceiling windows, rooftop bar, and walking distance to Times Square and Central Park.',
+        badge: 'Popular',
+        rooms: [
+            { id: 'r1', name: 'City View Queen', size: '32 m²', beds: '1 Queen Bed', guests: 2, price: 350, image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80' },
+            { id: 'r2', name: 'Skyline Corner Suite', size: '70 m²', beds: '1 King Bed', guests: 3, price: 720, image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80' },
+        ],
+    },
+    {
+        id: 6,
+        name: 'Bosphorus Heritage Hotel',
+        location: 'Istanbul, Turkey',
+        destination: 'istanbul',
+        rating: 4.8,
+        reviews: 1789,
+        price: 180,
+        currency: '$',
+        image: 'https://images.unsplash.com/photo-1455587734955-081b22074882?w=800&q=80',
+        gallery: [
+            'https://images.unsplash.com/photo-1455587734955-081b22074882?w=800&q=80',
+            'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80',
+        ],
+        type: 'Hotel',
+        amenities: ['wifi', 'pool', 'spa', 'restaurant', 'bar', 'parking'],
+        description: 'A restored Ottoman mansion on the Bosphorus shore offering authentic Turkish hospitality, hammam spa, and rooftop dining.',
+        badge: 'Heritage',
+        rooms: [
+            { id: 'r1', name: 'Heritage Room', size: '35 m²', beds: '1 Double Bed', guests: 2, price: 180, image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80' },
+            { id: 'r2', name: 'Bosphorus Suite', size: '65 m²', beds: '1 King Bed', guests: 3, price: 340, image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80' },
+        ],
+    },
+];
+
+export const amenityLabels = {
+    wifi: 'Free WiFi',
+    pool: 'Swimming Pool',
+    spa: 'Spa & Wellness',
+    gym: 'Fitness Center',
+    parking: 'Free Parking',
+    restaurant: 'Restaurant',
+    bar: 'Bar & Lounge',
+    beach: 'Beach Access',
+    concierge: 'Concierge',
+};
+
+export const reviews = [
+    { id: 1, hotelId: 1, author: 'Sarah M.', avatar: 'SM', rating: 5, date: '2 weeks ago', text: 'Absolutely stunning resort! The infinity pool views are unreal and the spa was heavenly. Will definitely return.' },
+    { id: 2, hotelId: 1, author: 'James K.', avatar: 'JK', rating: 5, date: '1 month ago', text: 'Top-tier service from check-in to check-out. The penthouse was worth every penny.' },
+    { id: 3, hotelId: 1, author: 'Aisha R.', avatar: 'AR', rating: 4, date: '1 month ago', text: 'Beautiful property and great location. Minor wait at the restaurant but otherwise perfect.' },
+    { id: 4, hotelId: 4, author: 'Liam P.', avatar: 'LP', rating: 5, date: '3 weeks ago', text: 'The jungle villa was a dream. Waking up to the sounds of nature and a private pool was magical.' },
+];
+
+// Homepage testimonials (independent of hotel reviews)
+export const testimonials = [
+    { id: 1, author: 'Elena Petrova', avatar: 'EP', role: 'Frequent traveler · 32 stays', rating: 5, text: 'Danube Stays has completely changed how I plan trips. The filters are powerful, prices are transparent, and I earned a free night in Bali within two months.' },
+    { id: 2, author: 'Marcus Lee', avatar: 'ML', role: 'Business traveler · 58 stays', rating: 5, text: 'Booking took under a minute and the instant confirmation meant I could head straight from the airport. The rewards program pays for itself.' },
+    { id: 3, author: 'Priya Nair', avatar: 'PN', role: 'Family vacationer · 14 stays', rating: 4, text: 'Loved being able to compare family-friendly amenities side by side. Found a resort with a kids club and saved 22% versus the other sites I checked.' },
+];
